@@ -1,0 +1,4 @@
+*.zip
+/docker/db-data/
+/docker/wp-cli.phar
+wp-content/debug.log

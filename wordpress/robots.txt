@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Crawl-delay:3
+sitemap:http://led-boards.ru/sitemap.xml
